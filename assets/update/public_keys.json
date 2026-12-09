@@ -1,0 +1,6 @@
+{
+  "comment": "Chaves PÚBLICAS Ed25519 que o app aceita para o manifesto de atualização. Gere com: dart run ship:ship keygen. A privada NUNCA entra aqui.",
+  "keys": [
+    "fR6CBK/3uckK6YMY4HuafXxB+BZVBESo4sGBt/QfS3A="
+  ]
+}

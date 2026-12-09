@@ -1,0 +1,38 @@
+# Release Windows com atualização interna (flutter-ship-kit).
+# Gerado por "ship add release": os valores vêm do ship.yaml.
+#
+# Para publicar (docs/06-fazer-release.md do kit):
+#   1. dart run ship:ship prepare X.Y.Z   (versão + notas)
+#   2. commit + push na main
+#   3. git tag vX.Y.Z && git push origin vX.Y.Z
+#
+# Configuração no GitHub (uma vez): docs/04-github.md do kit.
+name: Release
+
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    # Preso ao commit do ship no pubspec.lock (o comentário é a tag): o
+    # pipeline roda o mesmo kit que o projeto usa. Mude o kit.ref no
+    # ship.yaml e rode "ship add release", nunca à mão.
+    uses: pauloRodri29/flutter-ship-kit/.github/workflows/windows-release.yml@8c95866c74bf43c12a51ff63045acd8c84561591 # v0.3.1
+    with:
+      flutter-version: '3.41.4'
+      # VARIÁVEIS do repositório (Settings > Secrets and variables > Actions >
+      # Variables), não secrets.
+      dist-repo: ${{ vars.UPDATE_DIST_REPO }}
+      rtdb-url: ${{ vars.FIREBASE_RTDB_URL }}
+    secrets:
+      UPDATE_SIGNING_KEY: ${{ secrets.UPDATE_SIGNING_KEY }}
+      DIST_TOKEN: ${{ secrets.DIST_TOKEN }}
+      FIREBASE_SA_KEY: ${{ secrets.FIREBASE_SA_KEY }}

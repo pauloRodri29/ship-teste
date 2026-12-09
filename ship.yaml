@@ -1,0 +1,50 @@
+# Configuração do flutter-ship-kit. Referência: docs/03-ship-yaml.md do kit.
+# Depois de mudar, rode: dart run ship:ship add release  (atualiza os gerados)
+ship: 1
+
+app:
+  # Nome exibido (instalador, menu Iniciar, título do modal).
+  name: Ship Teste
+  # Identificador do app no manifesto. NUNCA mude depois da 1ª release:
+  # instalações antigas rejeitam manifesto com outro id.
+  id: com.teste.shipteste
+  # Nome do .exe: igual ao BINARY_NAME do windows/CMakeLists.txt.
+  binary: ship_teste
+  publisher: Teste
+  # Pasta dos dados do kit em %LOCALAPPDATA% (downloads e estado).
+  data_folder: com.teste.shipteste
+
+windows:
+  # AppId do Inno Setup. NUNCA mude: trocar instala outro programa em paralelo.
+  installer_guid: FA95F3B6-581B-4458-83FB-70CAE935FDC4
+  # Mutex de instância única (main.cpp e instalador usam o mesmo).
+  mutex: ShipTeste.SingleInstance
+  # brazilianportuguese | english | portuguese | spanish
+  language: brazilianportuguese
+
+release:
+  # Versão do Flutter usada no GitHub Actions.
+  flutter_version: 3.41.4
+  channel: stable
+  architectures: [x64]
+  notes_dir: release-notes
+  # Chaves PÚBLICAS de assinatura (asset do app e conferência no pipeline).
+  public_keys: assets/update/public_keys.json
+  # Pacotes Dart puros do projeto para testar no pipeline (dart test).
+  dart_packages: []
+  # Aviso em tempo real pelo Firebase RTDB (vazio = desligado).
+  # Ex.: releases/ship_teste/stable. Ver docs/07-firebase.md.
+  firebase_rtdb_path: ''
+
+updater:
+  # mobx | getx | bloc | provider | none
+  state: none
+  # Pasta da integração gerada por "ship add updater".
+  dir: lib/app_update
+  # Aparência: default (tokens) | components (peças suas) | custom (do zero).
+  # Guia: docs/13-interface-personalizada.md do kit.
+  ui: default
+
+kit:
+  git: https://github.com/pauloRodri29/flutter-ship-kit.git
+  ref: v0.3.1

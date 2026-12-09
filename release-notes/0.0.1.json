@@ -1,0 +1,9 @@
+{
+  "urgency": "normal",
+  "auto_open": false,
+  "min_supported_version": null,
+  "notes": [
+    "Primeira versão do app de teste do flutter-ship-kit."
+  ],
+  "warnings": []
+}
