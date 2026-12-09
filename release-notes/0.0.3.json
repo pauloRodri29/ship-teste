@@ -1,0 +1,10 @@
+{
+  "urgency": "urgent",
+  "auto_open": false,
+  "min_supported_version": null,
+  "notes": [
+    "Teste de atualização urgente: baixa sozinha em segundo plano e abre o aviso quando terminar.",
+    "A janela agora se chama \"Ship Teste\"."
+  ],
+  "warnings": []
+}
