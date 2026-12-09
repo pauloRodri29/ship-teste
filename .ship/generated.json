@@ -1,9 +1,9 @@
 {
   "comment": "Gerado pelo ship: hash de cada arquivo gerado, para avisar quando um foi editado à mão (o ship o substitui). Mantenha no git.",
-  "kit_ref": "v0.3.1",
-  "kit_commit": "8c95866c74bf43c12a51ff63045acd8c84561591",
+  "kit_ref": "v0.3.2",
+  "kit_commit": "1392d355d52d1a9a12d680164b9b05d42869746a",
   "files": {
-    ".github/workflows/release.yml": "f09b4ab143d0615026499b64766bd2850054324d76bea409c3547d00067936c9",
+    ".github/workflows/release.yml": "fd3553c2620a4acb601a688581d489f174acd0eb1f1cb63bbbeb5cfba95bee4b",
     "installer/build_installer.ps1": "35f30b5c3ce8058f1b7ee02a3f4e21fdf4433b4093e1bb1eb6e6ceb7ec8be6dc",
     "installer/setup.iss": "4b8d0c7de6c89cf6174a239be417826902de6aa24ddcde238eebc4079caae970",
     "lib/app_update/app_update.dart": "dea9d6d23b22366d4abe5243e1b162d06d7a89f5002ef0c0b968a07b745c1a88"
