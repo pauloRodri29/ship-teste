@@ -49,3 +49,6 @@ app.*.map.json
 /dist/
 # cópia local da chave privada (ship keygen)
 /chave-assinatura*.txt
+
+# Builds geradas pelo ship build (docs/17 do kit)
+/release-project/
