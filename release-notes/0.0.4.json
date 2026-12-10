@@ -1,0 +1,10 @@
+{
+  "urgency": "normal",
+  "auto_open": false,
+  "min_supported_version": null,
+  "notes": [
+    "Teste do flutter-ship-kit 0.4.0 (main, antes da tag).",
+    "Atualizador com as correções da 0.3.3: o prazo do urgente conta do primeiro aviso."
+  ],
+  "warnings": []
+}
