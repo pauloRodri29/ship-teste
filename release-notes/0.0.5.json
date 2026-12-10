@@ -1,0 +1,10 @@
+{
+  "urgency": "urgent",
+  "auto_open": false,
+  "min_supported_version": null,
+  "notes": [
+    "Teste do urgente com o flutter-ship-kit 0.4.0: o prazo de 30 minutos para adiar conta da primeira vez que este aviso aparece.",
+    "Depois de adiar duas vezes, o aviso diz que o prazo para adiar terminou."
+  ],
+  "warnings": []
+}

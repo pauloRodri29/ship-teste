@@ -25,7 +25,7 @@ jobs:
     # Preso ao commit do ship no pubspec.lock (o comentário é a tag): o
     # pipeline roda o mesmo kit que o projeto usa. Mude o kit.ref no
     # ship.yaml e rode "ship add release", nunca à mão.
-    uses: pauloRodri29/flutter-ship-kit/.github/workflows/windows-release.yml@e878fb0a08e0545a27823f1bbb482ebfc919d707 # e878fb0a08e0545a27823f1bbb482ebfc919d707
+    uses: pauloRodri29/flutter-ship-kit/.github/workflows/windows-release.yml@afdc575c0687999ce73f8957ded235d975f28cee # afdc575c0687999ce73f8957ded235d975f28cee
     with:
       flutter-version: '3.41.4'
       # VARIÁVEIS do repositório (Settings > Secrets and variables > Actions >
