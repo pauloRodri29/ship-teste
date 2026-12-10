@@ -1,6 +1,6 @@
 # Histórico de versões do app
 
-Versão atual do app: **0.0.3+4** de **09/12/2026**
+Versão atual do app: **0.0.4+5** de **09/12/2026**
 
 Cada build gerada de `ship_teste` com `ship build` ganha uma entrada aqui:
 por que saiu, o que mudou e por que os números que não subiram ficaram como
@@ -21,6 +21,19 @@ está instalado num aparelho.
 | BUILD | Toda build gerada. Só ele subindo = build de teste, não entregue a usuário. Nunca zera nem repete | — |
 
 ## Versões
+
+### 0.0.4+5 — 09/12/2026
+
+**Motivo:** Primeira entrega Android
+
+**Alterações:**
+- App de teste no Android
+
+**Números mantidos:**
+- MAJOR 0: mantido; nada incompatível, atualiza por cima sem perder dados.
+- MINOR 0: mantido; sem função nova.
+
+**Build:** apk, a partir de 0.0.3+4 (patch).
 
 ### 0.0.3+4 — 09/12/2026
 
