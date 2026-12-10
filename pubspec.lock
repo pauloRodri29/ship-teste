@@ -77,20 +77,20 @@ packages:
     dependency: transitive
     description:
       path: "packages/desktop_updater"
-      ref: afdc575c0687999ce73f8957ded235d975f28cee
-      resolved-ref: afdc575c0687999ce73f8957ded235d975f28cee
+      ref: "524f0617bc67b391dc5747e329a21b2a3947989f"
+      resolved-ref: "524f0617bc67b391dc5747e329a21b2a3947989f"
       url: "https://github.com/pauloRodri29/flutter-ship-kit.git"
     source: git
-    version: "0.3.3"
+    version: "0.4.0"
   desktop_updater_flutter:
     dependency: "direct main"
     description:
       path: "packages/desktop_updater_flutter"
-      ref: afdc575c0687999ce73f8957ded235d975f28cee
-      resolved-ref: afdc575c0687999ce73f8957ded235d975f28cee
+      ref: "v0.4.0"
+      resolved-ref: "524f0617bc67b391dc5747e329a21b2a3947989f"
       url: "https://github.com/pauloRodri29/flutter-ship-kit.git"
     source: git
-    version: "0.3.3"
+    version: "0.4.0"
   fake_async:
     dependency: transitive
     description:
@@ -246,11 +246,11 @@ packages:
     dependency: "direct dev"
     description:
       path: "packages/ship"
-      ref: afdc575c0687999ce73f8957ded235d975f28cee
-      resolved-ref: afdc575c0687999ce73f8957ded235d975f28cee
+      ref: "v0.4.0"
+      resolved-ref: "524f0617bc67b391dc5747e329a21b2a3947989f"
       url: "https://github.com/pauloRodri29/flutter-ship-kit.git"
     source: git
-    version: "0.3.3"
+    version: "0.4.0"
   sky_engine:
     dependency: transitive
     description: flutter
