@@ -1,0 +1,10 @@
+{
+  "urgency": "urgent",
+  "auto_open": false,
+  "min_supported_version": null,
+  "notes": [
+    "Teste dos adiamentos do urgente: use \"Lembrar mais tarde\" duas vezes.",
+    "No terceiro aviso não dá mais para adiar e aparece que o prazo terminou."
+  ],
+  "warnings": []
+}
