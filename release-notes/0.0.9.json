@@ -1,0 +1,10 @@
+{
+  "urgency": "normal",
+  "auto_open": false,
+  "min_supported_version": null,
+  "notes": [
+    "Versão normal do teste de histórico (flutter-ship-kit 0.5.0).",
+    "Vindo da 0.0.7: chega como urgente por causa da 0.0.8 pulada, que aparece em \"Versões anteriores (1)\"."
+  ],
+  "warnings": []
+}
