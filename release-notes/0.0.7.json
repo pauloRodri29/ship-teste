@@ -1,0 +1,11 @@
+{
+  "urgency": "normal",
+  "auto_open": true,
+  "min_supported_version": null,
+  "notes": [
+    "Teste do flutter-ship-kit 0.5.0 (branch release/0.5.0, antes da tag).",
+    "O manifesto agora traz o histórico das versões anteriores: quem vem de uma versão com o kit antigo não vê, e atualiza normalmente.",
+    "A partir desta versão, quem pular versões vê as notas delas em \"Versões anteriores\"."
+  ],
+  "warnings": []
+}

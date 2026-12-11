@@ -1,12 +1,12 @@
 # Release Windows com atualização interna (flutter-ship-kit).
 # Gerado por "ship add release": os valores vêm do ship.yaml.
 #
-# Para publicar (docs/06-fazer-release.md do kit):
+# Para publicar (https://github.com/pauloRodri29/flutter-ship-kit/blob/15923ab/docs/06-fazer-release.md):
 #   1. dart run ship:ship prepare X.Y.Z   (versão + notas)
 #   2. commit + push na main
 #   3. git tag vX.Y.Z && git push origin vX.Y.Z
 #
-# Configuração no GitHub (uma vez): docs/04-github.md do kit.
+# Configuração no GitHub (uma vez): https://github.com/pauloRodri29/flutter-ship-kit/blob/15923ab/docs/04-github.md
 name: Release
 
 on:
@@ -25,7 +25,7 @@ jobs:
     # Preso ao commit do ship no pubspec.lock (o comentário é a tag): o
     # pipeline roda o mesmo kit que o projeto usa. Mude o kit.ref no
     # ship.yaml e rode "ship add release", nunca à mão.
-    uses: pauloRodri29/flutter-ship-kit/.github/workflows/windows-release.yml@524f0617bc67b391dc5747e329a21b2a3947989f # v0.4.0
+    uses: pauloRodri29/flutter-ship-kit/.github/workflows/windows-release.yml@15923ababac8cc35a39e9ce1197f4adc49922182 # 15923ab
     with:
       flutter-version: '3.41.4'
       # VARIÁVEIS do repositório (Settings > Secrets and variables > Actions >

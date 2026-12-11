@@ -1,7 +1,7 @@
 // Integração da atualização interna (flutter-ship-kit).
 // Gerado: substituído a cada "ship add updater". Não edite: o que é seu
 // fica em ajustes.dart, criterios.dart e update_ui.dart.
-// Guia: docs/05-integrar-no-app.md do kit.
+// Guia: https://github.com/pauloRodri29/flutter-ship-kit/blob/15923ab/docs/05-integrar-no-app.md
 import 'package:desktop_updater_flutter/desktop_updater_flutter.dart';
 import 'package:flutter/material.dart';
 
@@ -15,7 +15,8 @@ const kUpdateDataFolder = 'com.teste.shipteste';
 const kUpdateKeysAsset = 'assets/update/public_keys.json';
 
 /// O controlador único da atualização (um `ChangeNotifier`). Critérios de
-/// aceite e etapas: criterios.dart. Aparelho e armazenamento: ajustes.dart.
+/// aceite e etapas: criterios.dart. Aparelho e armazenamento:
+/// ajustes.dart.
 final appUpdate = UpdateController(
   criteria: criteriosDeAceite,
   steps: etapas,

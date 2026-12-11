@@ -1,0 +1,41 @@
+{
+  // Configurações de execução do ship-teste (Run and Debug / F5).
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "ship_teste",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": ["-d", "windows"]
+    },
+    {
+      // Ensaio local: busca a atualização em http://127.0.0.1:8787 (não no
+      // GitHub) e finge estar na 0.0.3. Precisa do servidor de ensaio no ar.
+      "name": "ship_teste (ensaio local 0.0.3)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [
+        "-d",
+        "windows",
+        "--dart-define=UPDATE_REHEARSAL_URL=http://127.0.0.1:8787",
+        "--dart-define=UPDATE_REHEARSAL_VERSION=0.0.3+4"
+      ]
+    },
+    {
+      // Ensaio local sem versão pulada: a atualização fica normal, sem
+      // "Versões anteriores".
+      "name": "ship_teste (ensaio local 0.0.6)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [
+        "-d",
+        "windows",
+        "--dart-define=UPDATE_REHEARSAL_URL=http://127.0.0.1:8787",
+        "--dart-define=UPDATE_REHEARSAL_VERSION=0.0.6+8"
+      ]
+    }
+  ]
+}
