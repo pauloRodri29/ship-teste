@@ -1,0 +1,15 @@
+{
+  "urgency": "urgent",
+  "auto_open": false,
+  "min_supported_version": null,
+  "notes": [
+    "Versão urgente do teste de histórico (flutter-ship-kit 0.5.0).",
+    "Quem pular esta versão recebe a próxima como urgente, com o aviso \"Inclui uma correção urgente da versão 0.0.8\"."
+  ],
+  "warnings": [
+    {
+      "level": "check",
+      "text": "Aviso de confirmação da 0.0.8: quem pular esta versão vê este aviso só para leitura, sem \"Estou ciente\"."
+    }
+  ]
+}
