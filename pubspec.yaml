@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 0.0.12+14
+version: 0.0.13+15
 
 environment:
   sdk: ^3.11.1
@@ -38,7 +38,7 @@ dependencies:
     git:
       url: https://github.com/pauloRodri29/flutter-ship-kit.git
       path: packages/desktop_updater_flutter
-      ref: c797100467a3fb887ade269c7daec0e69f9dbd7c
+      ref: 21b3ee99bc3a4b70f7b161bc67b8e44cb5fe7170
 
 dev_dependencies:
   flutter_test:
@@ -54,7 +54,7 @@ dev_dependencies:
     git:
       url: https://github.com/pauloRodri29/flutter-ship-kit.git
       path: packages/ship
-      ref: c797100467a3fb887ade269c7daec0e69f9dbd7c
+      ref: 21b3ee99bc3a4b70f7b161bc67b8e44cb5fe7170
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
