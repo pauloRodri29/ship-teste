@@ -1,7 +1,7 @@
 // Integração da atualização interna (flutter-ship-kit).
 // Gerado: substituído a cada "ship add updater". Não edite: o que é seu
 // fica em ajustes.dart, criterios.dart e update_ui.dart.
-// Guia: https://github.com/pauloRodri29/flutter-ship-kit/blob/eb273baae07f723f8cab2e22cbdfbfde1fdf43da/docs/05-integrar-no-app.md
+// Guia: https://github.com/pauloRodri29/flutter-ship-kit/blob/c797100467a3fb887ade269c7daec0e69f9dbd7c/docs/05-integrar-no-app.md
 import 'package:desktop_updater_flutter/desktop_updater_flutter.dart';
 import 'package:flutter/material.dart';
 

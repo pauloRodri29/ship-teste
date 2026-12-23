@@ -38,7 +38,7 @@ dependencies:
     git:
       url: https://github.com/pauloRodri29/flutter-ship-kit.git
       path: packages/desktop_updater_flutter
-      ref: eb273baae07f723f8cab2e22cbdfbfde1fdf43da
+      ref: c797100467a3fb887ade269c7daec0e69f9dbd7c
 
 dev_dependencies:
   flutter_test:
@@ -54,7 +54,7 @@ dev_dependencies:
     git:
       url: https://github.com/pauloRodri29/flutter-ship-kit.git
       path: packages/ship
-      ref: eb273baae07f723f8cab2e22cbdfbfde1fdf43da
+      ref: c797100467a3fb887ade269c7daec0e69f9dbd7c
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
