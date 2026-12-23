@@ -1,12 +1,13 @@
-# Release Windows com atualização interna (flutter-ship-kit).
+# Release Windows + Android com atualização interna (flutter-ship-kit).
 # Gerado por "ship add release": os valores vêm do ship.yaml.
 #
-# Para publicar (https://github.com/pauloRodri29/flutter-ship-kit/blob/v0.5.0/docs/06-fazer-release.md):
+# Para publicar (https://github.com/pauloRodri29/flutter-ship-kit/blob/eb273baae07f723f8cab2e22cbdfbfde1fdf43da/docs/06-fazer-release.md):
 #   1. dart run ship:ship prepare X.Y.Z   (versão + notas)
 #   2. commit + push na main
 #   3. git tag vX.Y.Z && git push origin vX.Y.Z
 #
-# Configuração no GitHub (uma vez): https://github.com/pauloRodri29/flutter-ship-kit/blob/v0.5.0/docs/04-github.md
+# Configuração no GitHub (uma vez): https://github.com/pauloRodri29/flutter-ship-kit/blob/eb273baae07f723f8cab2e22cbdfbfde1fdf43da/docs/04-github.md e
+# https://github.com/pauloRodri29/flutter-ship-kit/blob/eb273baae07f723f8cab2e22cbdfbfde1fdf43da/docs/18-android.md (chave de release do Android).
 name: Release
 
 on:
@@ -25,14 +26,19 @@ jobs:
     # Preso ao commit do ship no pubspec.lock (o comentário é a tag): o
     # pipeline roda o mesmo kit que o projeto usa. Mude o kit.ref no
     # ship.yaml e rode "ship add release", nunca à mão.
-    uses: pauloRodri29/flutter-ship-kit/.github/workflows/windows-release.yml@ebf4eae056c1ec79687cae4b1e5260f7a208102b # v0.5.0
+    uses: pauloRodri29/flutter-ship-kit/.github/workflows/app-release.yml@eb273baae07f723f8cab2e22cbdfbfde1fdf43da # eb273baae07f723f8cab2e22cbdfbfde1fdf43da
     with:
       flutter-version: '3.41.4'
       # VARIÁVEIS do repositório (Settings > Secrets and variables > Actions >
       # Variables), não secrets.
       dist-repo: ${{ vars.UPDATE_DIST_REPO }}
       rtdb-url: ${{ vars.FIREBASE_RTDB_URL }}
+      android-cert-sha256: ${{ vars.ANDROID_CERT_SHA256 }}
     secrets:
       UPDATE_SIGNING_KEY: ${{ secrets.UPDATE_SIGNING_KEY }}
       DIST_TOKEN: ${{ secrets.DIST_TOKEN }}
       FIREBASE_SA_KEY: ${{ secrets.FIREBASE_SA_KEY }}
+      ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+      ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+      ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+      ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}

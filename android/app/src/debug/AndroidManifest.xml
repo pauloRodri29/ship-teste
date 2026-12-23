@@ -4,4 +4,6 @@
          to allow setting breakpoints, to provide hot reload, etc.
     -->
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Ensaio da atualização (flutter-ship-kit): HTTP só para o 127.0.0.1, só no debug. -->
+    <application android:networkSecurityConfig="@xml/network_security_config" />
 </manifest>

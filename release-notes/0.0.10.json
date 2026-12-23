@@ -1,0 +1,10 @@
+{
+  "urgency": "normal",
+  "auto_open": false,
+  "min_supported_version": null,
+  "notes": [
+    "Primeira versão publicada também para Android",
+    "A partir desta versão o app Android se atualiza pelo próprio app"
+  ],
+  "warnings": []
+}
