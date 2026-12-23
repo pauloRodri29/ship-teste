@@ -1,0 +1,10 @@
+{
+  "urgency": "critical",
+  "auto_open": true,
+  "min_supported_version": null,
+  "notes": [
+    "Teste de atualização crítica no Android",
+    "No Android a instalação crítica não tem contagem regressiva: a pessoa confirma"
+  ],
+  "warnings": []
+}
