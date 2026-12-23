@@ -1,0 +1,11 @@
+{
+  "platforms": ["windows"],
+  "urgency": "normal",
+  "auto_open": false,
+  "min_supported_version": null,
+  "notes": [
+    "Versão só para Windows (teste do campo platforms)",
+    "O Android continua na 0.0.13 e não vê esta versão"
+  ],
+  "warnings": []
+}
