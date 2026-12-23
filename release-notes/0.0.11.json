@@ -1,0 +1,10 @@
+{
+  "urgency": "normal",
+  "auto_open": false,
+  "min_supported_version": null,
+  "notes": [
+    "Primeira atualização do Android feita pelo próprio app",
+    "Teste do pedido de permissão e do cancelamento da instalação"
+  ],
+  "warnings": []
+}
