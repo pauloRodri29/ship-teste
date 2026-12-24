@@ -34,22 +34,47 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Ship Teste')),
-      body: const Center(
-        child: Padding(
-          padding: EdgeInsets.all(24),
-          child: Text(
-            'App de teste do flutter-ship-kit.\n\n'
-            'Publique uma versão nova (tag vX.Y.Z) e use '
-            '"Verificar atualização" no rodapé.',
-            textAlign: TextAlign.center,
+      // Os quatro presets do ponto de acesso (UpdateAccess), para conferir
+      // na tela: ícone na AppBar, item no menu lateral, faixa no topo e o
+      // rodapé.
+      appBar: AppBar(
+        title: const Text('Ship Teste'),
+        actions: const [UpdateAccess.icon(), SizedBox(width: 8)],
+      ),
+      drawer: Drawer(
+        child: SafeArea(
+          child: ListView(
+            children: const [
+              ListTile(title: Text('Ship Teste')),
+              Divider(),
+              UpdateAccess.tile(),
+            ],
           ),
         ),
+      ),
+      body: const Column(
+        children: [
+          UpdateAccess.banner(),
+          Expanded(
+            child: Center(
+              child: Padding(
+                padding: EdgeInsets.all(24),
+                child: Text(
+                  'App de teste do flutter-ship-kit.\n\n'
+                  'Acesso à atualização: ícone na barra de cima, item no '
+                  'menu lateral, faixa no topo (só com versão nova) e '
+                  'rodapé.',
+                  textAlign: TextAlign.center,
+                ),
+              ),
+            ),
+          ),
+        ],
       ),
       bottomNavigationBar: const SafeArea(
         child: Padding(
           padding: EdgeInsets.all(12),
-          child: UpdateFooter(),
+          child: UpdateAccess(),
         ),
       ),
     );

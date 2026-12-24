@@ -52,4 +52,4 @@ updater:
 
 kit:
   git: https://github.com/pauloRodri29/flutter-ship-kit.git
-  ref: 21b3ee99bc3a4b70f7b161bc67b8e44cb5fe7170
+  ref: 765e1aa8a14298d766de7a150768c508883fb46d
