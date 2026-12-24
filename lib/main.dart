@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:desktop_updater_flutter/desktop_updater_flutter.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import 'app_update/app_update.dart';
@@ -114,6 +115,14 @@ class _MenuLateral extends StatelessWidget {
                     title: const Text('Sobre'),
                     onTap: () => _abrir(context, const SobrePage()),
                   ),
+                  // Só em debug: todos os estados da atualização com a
+                  // aparência do app (flutter-ship-kit, doc 13 §7).
+                  if (kDebugMode)
+                    ListTile(
+                      leading: const Icon(Icons.preview_outlined),
+                      title: const Text('Pré-visualizar a atualização'),
+                      onTap: () => _abrir(context, appUpdatePreview()),
+                    ),
                 ],
               ),
             ),
