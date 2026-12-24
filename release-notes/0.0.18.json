@@ -1,0 +1,10 @@
+{
+  "urgency": "normal",
+  "auto_open": false,
+  "min_supported_version": null,
+  "notes": [
+    "Correção: o rodapé com versão nova não cobre mais a tela",
+    "Teste da faixa no topo com o rodapé embaixo"
+  ],
+  "warnings": []
+}
