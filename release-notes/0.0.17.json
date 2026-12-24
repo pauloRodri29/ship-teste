@@ -1,0 +1,10 @@
+{
+  "urgency": "normal",
+  "auto_open": false,
+  "min_supported_version": null,
+  "notes": [
+    "Teste dos presets com versão nova: ícone com aviso, item do menu e faixa no topo",
+    "Versão publicada para Windows e Android"
+  ],
+  "warnings": []
+}
