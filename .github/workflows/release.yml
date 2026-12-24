@@ -1,13 +1,13 @@
 # Release Windows + Android com atualização interna (flutter-ship-kit).
 # Gerado por "ship add release": os valores vêm do ship.yaml.
 #
-# Para publicar (https://github.com/pauloRodri29/flutter-ship-kit/blob/v0.6.0/docs/06-fazer-release.md):
+# Para publicar (https://github.com/pauloRodri29/flutter-ship-kit/blob/480a887108d5ba20b1ebf0d0f2e9247b88e9732a/docs/06-fazer-release.md):
 #   1. dart run ship:ship prepare X.Y.Z   (versão + notas)
 #   2. commit + push na main
 #   3. git tag vX.Y.Z && git push origin vX.Y.Z
 #
-# Configuração no GitHub (uma vez): https://github.com/pauloRodri29/flutter-ship-kit/blob/v0.6.0/docs/04-github.md e
-# https://github.com/pauloRodri29/flutter-ship-kit/blob/v0.6.0/docs/18-android.md (chave de release do Android).
+# Configuração no GitHub (uma vez): https://github.com/pauloRodri29/flutter-ship-kit/blob/480a887108d5ba20b1ebf0d0f2e9247b88e9732a/docs/04-github.md e
+# https://github.com/pauloRodri29/flutter-ship-kit/blob/480a887108d5ba20b1ebf0d0f2e9247b88e9732a/docs/18-android.md (chave de release do Android).
 name: Release
 
 on:
@@ -26,7 +26,7 @@ jobs:
     # Preso ao commit do ship no pubspec.lock (o comentário é a tag): o
     # pipeline roda o mesmo kit que o projeto usa. Mude o kit.ref no
     # ship.yaml e rode "ship add release", nunca à mão.
-    uses: pauloRodri29/flutter-ship-kit/.github/workflows/app-release.yml@e217fe5da271de96470763473c99197a31806fe1 # v0.6.0
+    uses: pauloRodri29/flutter-ship-kit/.github/workflows/app-release.yml@480a887108d5ba20b1ebf0d0f2e9247b88e9732a # 480a887108d5ba20b1ebf0d0f2e9247b88e9732a
     with:
       flutter-version: '3.41.4'
       # VARIÁVEIS do repositório (Settings > Secrets and variables > Actions >

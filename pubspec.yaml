@@ -38,7 +38,7 @@ dependencies:
     git:
       url: https://github.com/pauloRodri29/flutter-ship-kit.git
       path: packages/desktop_updater_flutter
-      ref: v0.6.0
+      ref: 480a887108d5ba20b1ebf0d0f2e9247b88e9732a
 
 dev_dependencies:
   flutter_test:
@@ -54,7 +54,7 @@ dev_dependencies:
     git:
       url: https://github.com/pauloRodri29/flutter-ship-kit.git
       path: packages/ship
-      ref: v0.6.0
+      ref: 480a887108d5ba20b1ebf0d0f2e9247b88e9732a
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -67,6 +67,8 @@ flutter:
   # the material Icons class.
   assets:
     - assets/update/public_keys.json
+    # Histórico da tela "Novidades" (lib/novidades.dart).
+    - release-notes/
   uses-material-design: true
 
   # To add assets to your application, add an assets section, like this:

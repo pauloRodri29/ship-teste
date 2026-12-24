@@ -93,8 +93,8 @@ packages:
     dependency: transitive
     description:
       path: "packages/desktop_updater"
-      ref: e217fe5da271de96470763473c99197a31806fe1
-      resolved-ref: e217fe5da271de96470763473c99197a31806fe1
+      ref: "480a887108d5ba20b1ebf0d0f2e9247b88e9732a"
+      resolved-ref: "480a887108d5ba20b1ebf0d0f2e9247b88e9732a"
       url: "https://github.com/pauloRodri29/flutter-ship-kit.git"
     source: git
     version: "0.6.0"
@@ -102,8 +102,8 @@ packages:
     dependency: "direct main"
     description:
       path: "packages/desktop_updater_flutter"
-      ref: "v0.6.0"
-      resolved-ref: e217fe5da271de96470763473c99197a31806fe1
+      ref: "480a887108d5ba20b1ebf0d0f2e9247b88e9732a"
+      resolved-ref: "480a887108d5ba20b1ebf0d0f2e9247b88e9732a"
       url: "https://github.com/pauloRodri29/flutter-ship-kit.git"
     source: git
     version: "0.6.0"
@@ -382,8 +382,8 @@ packages:
     dependency: "direct dev"
     description:
       path: "packages/ship"
-      ref: "v0.6.0"
-      resolved-ref: e217fe5da271de96470763473c99197a31806fe1
+      ref: "480a887108d5ba20b1ebf0d0f2e9247b88e9732a"
+      resolved-ref: "480a887108d5ba20b1ebf0d0f2e9247b88e9732a"
       url: "https://github.com/pauloRodri29/flutter-ship-kit.git"
     source: git
     version: "0.6.0"
